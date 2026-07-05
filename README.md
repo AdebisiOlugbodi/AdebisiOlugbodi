@@ -5,10 +5,11 @@
 
 
 
-- 🔭 I’m currently working on an XAI Audit Toolkit
+- I’m a student researcher at the University of Wolverhampton.
+- I'm currently working on an XAI Audit Toolkit
 
 
 
-- 😄 Pronouns: She/Her
+- Pronouns: She/Her
 
   
